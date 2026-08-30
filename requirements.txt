@@ -2,3 +2,4 @@ streamlit
 ultralytics
 opencv-python
 playsound3
+cv2
