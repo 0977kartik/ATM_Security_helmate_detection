@@ -1,6 +1,8 @@
 # ATM_Security_helmate_detection
 ATM Helmet Detection is an AI security tool using Python, OpenCV, and YOLOv8 to identify people obscuring their faces inside ATM kiosks. It processes live CCTV feeds to detect helmets or masks, logs photographic evidence, and sends real-time webhook alerts to bank security hubs to prevent fraud, theft, and kiosk vandalism.
 
+A real-time helmet detection system built with **YOLOv8** and **Streamlit** to enhance ATM security premises by triggering immediate audio alerts upon violation detection.
+
 
 ## 📂 Project Structure
 
@@ -24,37 +26,6 @@ secure_atm/
 ├── .gitignore                   # Specific folders to ignore in version control
 └── README.md                    # Primary repository system documentation
 ```
-
-# Secure ATM - Helmet Detection App 🏦🪖
-
-A real-time helmet detection system built with **YOLOv8** and **Streamlit** to enhance ATM security premises by triggering immediate audio alerts upon violation detection.
-
----
-
-## 📋 Project Structure
-
-```text
-secure_atm/
-│
-├── models/
-│   └── best.pt                  # YOLOv8 trained model weights
-│
-├── src/
-│   ├── app.py                   # Main Streamlit dashboard application
-│   ├── detection_service.py     # YOLO computer vision detection logic
-│   ├── audio_service.py         # Beep alert audio loop management
-│   └── utils.py                 # Core utility helper functions
-│
-├── assets/
-│   └── beep.wav                 # Warning alert sound asset
-│
-├── config.py                    # Model paths and confidence threshold configs
-├── requirements.txt             # Project external dependencies
-├── .gitignore                   # Git version control exclusion file
-└── README.md                    # Project documentation front page
-```
-
----
 
 ## 🚀 Features
 
