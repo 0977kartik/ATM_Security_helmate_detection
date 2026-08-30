@@ -3,6 +3,3 @@ ultralytics
 opencv-python
 playsound3
 numpy
-
-
-
